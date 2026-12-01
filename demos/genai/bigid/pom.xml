@@ -10,7 +10,7 @@
 		<maven.compiler.source>11</maven.compiler.source>
 		<maven.compiler.target>11</maven.compiler.target>
 		<azure.ai.textanalytics.version>5.2.2</azure.ai.textanalytics.version>
-		<json.version>20231013</json.version>
+		<json.version>20260719</json.version>
 		<commons.io.version>2.16.1</commons.io.version>
 		<pdfbox.version>2.0.29</pdfbox.version>
 		<poi.version>5.4.0</poi.version>
