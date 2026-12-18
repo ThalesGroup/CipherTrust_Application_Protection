@@ -1,4 +1,4 @@
-package com.example;
+
 
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
@@ -182,6 +182,7 @@ public class CMUserSetHelper {
 
 			while ((line = br.readLine()) != null) {
 				totalnbrofrecords++;
+				// Append the email address to the payload
 				payloadBuilder.append("\"").append(line).append("\",");
 				count++;
 
