@@ -1,6 +1,5 @@
 
 
-
 class CustomException extends Exception {
 	private int errorCode;
 
